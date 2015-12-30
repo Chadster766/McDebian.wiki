@@ -1,4 +1,4 @@
-1. ## ## Debian Access Point Configuration
+## Debian Access Point Configuration
 
 McDebian uses hostapd service to create a Wireless Access Point (AP). Standard Router and AP firmwares do the same thing but are hardcoded for one purpose or the other. Debian give us the flexibility to configure it any why we like.
 
