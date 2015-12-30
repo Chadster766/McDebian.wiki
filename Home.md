@@ -14,7 +14,7 @@ To provide an advanced, powerful and customizable Linux router system that has:
 4. High software and software package quality standards
 5. A massive software package repository
 
-## McDebian compatible with the below Linksys WRT models:
+## McDebian is compatible with the below Linksys WRT models:
 
 1. WRT1900AC V1
 2. WRT1900AC V2
