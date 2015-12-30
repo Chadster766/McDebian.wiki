@@ -14,3 +14,10 @@ To provide an advanced, powerful and customizable Linux router system that has:
 4. High software and software package quality standards
 5. A massive software package repository
 
+-
+##Warning!
+
+**Flashing the McDebian firmware must only be done using a USB to Serial cable. 
+-
+
+**Please email me if you would like to be part of the development team or would like Contributor access to this GitHub.**
