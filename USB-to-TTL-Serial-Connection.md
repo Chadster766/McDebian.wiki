@@ -12,3 +12,8 @@
 ## USB to TTL Serial Cable example:
 
 * [adafruit USB to TTL cable](https://www.adafruit.com/product/954)
+
+-
+##Warning!
+
+Using a "USB to RS232" or "RS232 Null Modem" cable could damage you Linksys WRT router because they are different voltages.
