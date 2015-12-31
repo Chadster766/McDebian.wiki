@@ -2,7 +2,7 @@
 
 Cloning the Debian system is the same procedure as backing up the root file system except some addition steps need to be taken.
 
-Debian now uses the new udev persistent interface naming process. If you were to clone a McDebian system and plug the USB drive into a different Linksys WRT router and power it up the dmesg\journalctl will list some interfaces as "renamed". This is due to the network interfaces having different MAC Address then the previous system so the Debian system thinks they are new interfaces and gives them a new name. This of course will break routing, NAT, DHCP and Firewall rules.
+Debian now uses the new udev persistent interface naming process. If you were to clone a McDebian system and plug the USB drive into a different Linksys WRT router and power it up the dmesg\journalctl will list some interfaces as "renamed". This is due to the network interfaces having different MAC Address then the previous system so the Debian system thinks they are new interfaces and gives them a new name. This of course will break Routing, NAT, DHCP and the Firewall.
 
 The simple solution is to just force the Debian system to regenerate the original interface names.
 
