@@ -2,6 +2,8 @@
 
 The Linksys WRT1900\1200 routers have temperature sensors built in. You can use those sensors to shutdown your router if one of it's components gets too hot. The configuration in this Wiki will use a cron job to check the thermal sensors every 30 seconds and shutdown the router if any of the sensors report 85deg C or higher. If a thermal shutdown occurs it will be logged in a file "/root/overheat.log".
 
+## Add Thermal Protection
+
 1) Install lm-sensors package that is used to read the sensors.
 
 `apt-get install lm-sensors`
