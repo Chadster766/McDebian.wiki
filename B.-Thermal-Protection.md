@@ -1,0 +1,59 @@
+## Debian Thermal Protection
+
+The Linksys WRT1900\1200 routers have temperature sensors built in. You can use those sensors to shutdown your router if one of it's components gets too hot. The configuration in this Wiki will use a cron job to check the thermal sensors every 30 seconds and shut the router down if any of the sensors report 85deg C or higher.
+
+1) Install lm-sensors package that is used to read the sensors.
+
+`apt-get install lm-sensors`
+
+2) Auto detect the sensors by answering yes to all configuration questions.
+
+`sensors-detect`
+
+Check if auto detecting sensors was successful.
+
+`sensors`
+
+Output should be:
+
+```
+root@MCDEBIAN:~# sensors
+tmp421-i2c-0-4c
+Adapter: mv64xxx_i2c adapter
+temp1:        +40.4 C
+temp2:        +42.7 C
+
+armada_thermal-virtual-0
+Adapter: Virtual device
+temp1:        +67.5 C
+```
+
+4) Create sensor configuration file for sensor labels.
+
+```
+cat <<'EOF' >> /etc/sensors3.conf
+chip "tmp421-*"
+        label temp1 "DDR"
+        label temp2 "WIFI"
+chip "armada_thermal-virtual-*"
+        label temp1 "CPU"
+EOF
+```
+
+Check that the sensor labels are correct:
+
+`sensors`
+
+Output should be:
+
+```
+root@MCDEBIAN:~# sensors
+tmp421-i2c-0-4c
+Adapter: mv64xxx_i2c adapter
+DDR:          +40.4 C
+WIFI:         +42.7 C
+
+armada_thermal-virtual-0
+Adapter: Virtual device
+CPU:          +68.0 C
+```
