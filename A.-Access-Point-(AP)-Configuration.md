@@ -33,3 +33,7 @@ sed -i "s/iface br0 inet static/iface br0 inet dhcp/" /etc/network/interfaces
 sed -i "s/iface eth0 inet dhcp/iface eth0 inet manual/" /etc/network/interfaces
 sed -i "s/bridge_ports eth1 wlan1 wlan0/bridge_ports eth0 eth1 wlan1 wlan0/" /etc/network/interfaces
 ```
+
+4) Reboot
+
+`reboot`
