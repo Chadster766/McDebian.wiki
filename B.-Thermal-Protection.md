@@ -96,3 +96,7 @@ chmod 644 /etc/cron.d/mcdebian
 7) Change cron default logging to only log errors otherwise the journal would be flooded with cron entries.
 
 `sed -i "s/#EXTRA_OPTS=\"\"/EXTRA_OPTS=\'-L 4\'/" /etc/default/cron`
+
+8) Reboot
+
+`reboot`
