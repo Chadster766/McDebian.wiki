@@ -86,4 +86,13 @@ EOF
 ```
 `chmod +x /usr/sbin/thermal`
 
-6)
+6) Add the once a minute system cron job.
+
+```
+echo "* * * * * root /usr/sbin/thermal" >> /etc/cron.d/mcdebian
+chmod 644 /etc/cron.d/mcdebian
+```
+
+7) Change cron default logging to only log errors otherwise the journal would be flooded with cron entries.
+
+`sed -i "s/#EXTRA_OPTS=\"\"/EXTRA_OPTS=\'-L 4\'/" /etc/default/cron`
