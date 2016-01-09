@@ -57,3 +57,30 @@ armada_thermal-virtual-0
 Adapter: Virtual device
 CPU:          +68.0 C
 ```
+
+5) Make an executable script to check the sensors and do the shutdown when 85deg C is detected.
+
+```
+cat <<'EOF' >> /usr/sbin/thermal
+#!/bin/sh
+for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
+        if [ $TEMP -ge 85 ]; then
+                DATE=`date`;
+                echo "$DATE: Overheat shutting down system" >> /root/overheat.log
+                echo `sensors|grep +` >> /root/overheat.log
+                systemctl poweroff;
+		break;
+        fi
+done
+sleep 30
+for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
+        if [ $TEMP -ge 85 ]; then
+                DATE=`date`;
+                echo "$DATE: Overheat shutting down system" >> /root/overheat.log
+                echo `sensors|grep +` >> /root/overheat.log
+                systemctl poweroff;
+		break;
+        fi
+done
+EOF
+```
