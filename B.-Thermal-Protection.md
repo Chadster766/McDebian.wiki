@@ -83,4 +83,6 @@ for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
         fi
 done
 EOF
+
+chmod +x /usr/sbin/thermal
 ```
