@@ -1,6 +1,6 @@
 ## Debian Thermal Protection
 
-The Linksys WRT1900\1200 routers have temperature sensors built in. You can use those sensors to shutdown your router if one of it's components gets too hot. The configuration in this Wiki will use a cron job to check the thermal sensors every 30 seconds and shut the router down if any of the sensors report 85deg C or higher.
+The Linksys WRT1900\1200 routers have temperature sensors built in. You can use those sensors to shutdown your router if one of it's components gets too hot. The configuration in this Wiki will use a cron job to check the thermal sensors every 30 seconds and shutdown the router if any of the sensors report 85deg C or higher.
 
 1) Install lm-sensors package that is used to read the sensors.
 
