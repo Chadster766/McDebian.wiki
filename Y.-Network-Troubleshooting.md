@@ -1,0 +1,15 @@
+##Network Troubleshooting
+
+###DNS is not resolving on the router
+
+The below command will list the DHCP Servers the router received via DHCP from the ISP:
+
+`cat /etc/resolv.conf`
+
+If this doesn't list the DNS Servers you are expecting you can reconfigure Debian's Dynamic DNS service:
+
+```
+rm /etc/resolv.conf
+dpkg-reconfigure resolvconf
+reboot
+```
