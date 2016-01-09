@@ -26,7 +26,7 @@ ip6tables -D INPUT -i eth0 -p udp -m state --state NEW -m udp --dport 546 -j ACC
 ip6tables-save > /etc/ip6tables.up.rules
 ```
 
-3) Add Internet port to the bridge. (_**WRT1900AC V1:**_ don't change "bridge_ports eth0 eth1 wlan1 wlan0" in third command)
+3) Add Internet port to the bridge. (_**WRT1900AC V1:**_ don't change "/bridge_ports eth0 eth1 wlan1 wlan0/" in third command)
 
 ```
 sed -i "s/iface br0 inet static/iface br0 inet dhcp/" /etc/network/interfaces
