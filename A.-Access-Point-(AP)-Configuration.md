@@ -4,7 +4,7 @@ This configuration will make all the Ethernet ports and wireless interfaces on t
 
 ## AP Configuration
 
-###If you are configuring a WRT1900AC V1 you must substitute eth0 with eth1 in the below commands
+###If you are configuring a WRT1900AC V1 you must change eth0 to eth1 in the below commands.
 
 1) Disable the DHCP Server:
 
