@@ -4,13 +4,13 @@ This configuration will make all the Ethernet ports and wireless interfaces on t
 
 ## AP Configuration
 
+###If you are configuring a WRT1900AC V1 you must substitute eth0 with eth1 in the below commands
+
 1) Disable the DHCP Server:
 
 `systemctl disable isc-dhcp-server`
 
 2) Disable IPv4 NAT and IPv4\IPv6 Firewall
-
-###If you are configuring a WRT1900AC V1 you must substitute eth0 with eth1 in the below commands
 
 ```
 iptables -D POSTROUTING -t nat -o eth0 -j MASQUERADE
