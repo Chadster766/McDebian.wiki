@@ -29,4 +29,4 @@ Flashing the McDebian firmware must only be done using a USB to Serial cable.
 
 **Please email me if you would like to be part of the development team or would like Contributor access to this GitHub.**
 
-###[How I made McDebian](https://github.com/Chadster766/McDebian/wiki/Z)-How-I-made-McDebian)
+###[How I made McDebian](https://github.com/Chadster766/McDebian/wiki/Z.-How-I-made-McDebian)
