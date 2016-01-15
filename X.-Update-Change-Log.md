@@ -13,4 +13,4 @@ Under construction :smile:
 ### Updates:1. 
 
 1. Wireless driver code update to 10.3.0.16 (Code Exceptions; see commit comments) Supporting DFS channels and some bug fixes.
-1. 
+1. Wireless Regulatory Domain database updates for the latest country code wireless specifications.
