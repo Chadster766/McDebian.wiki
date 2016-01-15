@@ -7,7 +7,6 @@
 
 ### Additions:
 
-1. A boot script to check which hardware version of WRT1900AC McDebian is running on and put in udev device mapping to undo network reversal on WRT1900AC. This allows the McDebian documentation to be the same for all WRT1900\1200 models.
 1. An hourly cron job to clear all memory caches to maximize available memory.
 
 ### Updates:
