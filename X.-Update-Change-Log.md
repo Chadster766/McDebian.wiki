@@ -30,4 +30,6 @@ wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downl
 
 If you see the below error run command `apt-get install --reinstall libicu52`
 
-`wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicudata.so.52: Unable to run arch-specific checks`
+```
+wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicudata.so.52: Unable to run arch-specific checks
+```
