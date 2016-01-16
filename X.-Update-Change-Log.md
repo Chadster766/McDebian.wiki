@@ -16,7 +16,7 @@
 
 ### Update instructions:
 
-1) Login you McDebian router.
+1) Login you SSH into your router.
 
 2) Change to the root directory.
 
@@ -33,3 +33,7 @@ If you see the below error run command `apt-get install --reinstall libicu52`
 ```
 wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicudata.so.52: Unable to run arch-specific checks
 ```
+
+4) Apply update to rootfs.
+
+`tar zxf mcdebian-rootfs-update-v1_0_0.gz`
