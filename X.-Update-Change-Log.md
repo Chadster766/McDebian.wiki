@@ -24,7 +24,9 @@
 
 3) Download the rootfs update.
 
-`wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v1_0_0.gz`
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v1_0_0.gz
+```
 
 If you see the below error run command `apt-get install --reinstall libicu52`
 
