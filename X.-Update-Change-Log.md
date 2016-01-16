@@ -27,4 +27,5 @@
 `wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v1_0_0.gz`
 
 If you see the below error run command `apt-get install --reinstall libicu52`
+
 `wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicudata.so.52: Unable to run arch-specific checks`
