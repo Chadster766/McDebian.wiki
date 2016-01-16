@@ -1,4 +1,3 @@
-#Under construction :smile: 
 ## rootfs V1.0.0
 
 ### Fixes:
@@ -37,3 +36,17 @@ wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicud
 4) Apply update to rootfs.
 
 `tar zxf mcdebian-rootfs-update-v1_0_0.gz`
+
+5) Recommended but optional: Disable AC protocol on the 2.4Ghz wireless (AFAIK AC protocol was never specified for 2.4Ghz frequency)
+
+WRT1900AC V1:
+
+`sed -i s/ieee80211ac=1/ieee80211ac=0/g /etc/hostapd/wlan0.conf`
+
+WRT1900AC V2 and WRT1200AC:
+
+`sed -i s/ieee80211ac=1/ieee80211ac=0/g /etc/hostapd/wlan1.conf`
+
+6) Reboot the router.
+
+`reboot`
