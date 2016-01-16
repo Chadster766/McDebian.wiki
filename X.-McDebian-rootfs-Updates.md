@@ -37,7 +37,7 @@ wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicud
 
 `tar zxf mcdebian-rootfs-update-v1_0_0.gz`
 
-5) **Recommended but optional:** Disable AC protocol on the 2.4Ghz wireless (AFAIK AC protocol was never specified for 2.4Ghz frequency)
+5) **Recommended:** Disable AC protocol on the 2.4Ghz wireless (AFAIK AC protocol was never specified for 2.4Ghz frequency)
 
 WRT1900AC V1:
 
