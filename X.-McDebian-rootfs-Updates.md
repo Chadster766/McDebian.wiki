@@ -19,7 +19,7 @@
 
 2) Change to the root directory.
 
-`cd root`
+`cd /`
 
 3) Download the rootfs update.
 
