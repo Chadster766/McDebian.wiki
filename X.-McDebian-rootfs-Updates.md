@@ -15,7 +15,7 @@
 
 ### Update instructions:
 
-1) Login you SSH into your router.
+1) Login SSH into your router.
 
 2) Change to the root directory.
 
