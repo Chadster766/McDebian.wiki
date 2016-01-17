@@ -2,7 +2,7 @@
 
 ***
 
-McDebian is a complete Debian operating system for newer model Linksys WRT routers. A USB Drive\Key is required for the McDebian root file system (rootfs).
+McDebian is a complete Debian operating system for newer model Linksys WRT routers. A USB Drive\Key is required for the Debian root file system (rootfs).
 
 ## Purpose
 
