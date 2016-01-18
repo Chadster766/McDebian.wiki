@@ -1,6 +1,6 @@
-##Network Troubleshooting
+## Network Troubleshooting
 
-###DNS is not resolving on the router
+### DNS is not resolving on the router
 
 The below command will list the DHCP Servers the router received via DHCP from the ISP:
 
@@ -13,3 +13,9 @@ rm /etc/resolv.conf
 dpkg-reconfigure resolvconf
 reboot
 ```
+
+### Network issues after a McDebian clone, an interface MAC Address change or interfaces added
+
+I've seen where the interfaces can get renamed by udev a McDebian clone, a interface MAC Address change or interfaces added. The solution is simple force udev to use the original interface names but clearing the naming rules generate file with the below command.
+
+`rm /etc/udev/rules.d/70-persistent-net.rules`
