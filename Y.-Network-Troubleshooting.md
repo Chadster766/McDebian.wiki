@@ -16,6 +16,10 @@ reboot
 
 ### Network issues after a McDebian clone, an interface MAC Address change or interfaces added
 
-I've seen where the interfaces can get renamed by udev after a McDebian clone, a interface MAC Address change or interfaces added. The solution is simple force udev to use the original interface names but clearing the naming rules generate file with the below command.
+I've seen where the interfaces can get renamed by udev after a McDebian clone, a interface MAC Address change or interfaces added. To confirm that this issue is occurring the below command will list an interface as renamed.
+
+`journalctl | grep renamed` 
+
+The solution is simple. Force udev to use the original interface names but clearing the naming rules generate file with the below command.
 
 `rm /etc/udev/rules.d/70-persistent-net.rules`
