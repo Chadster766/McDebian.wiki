@@ -20,6 +20,6 @@ I've seen where the interfaces can get renamed by udev after a McDebian clone, a
 
 `journalctl | grep renamed` 
 
-The solution is simple. Force udev to use the original interface names but clearing the naming rules generate file with the below command.
+The solution is simple. Force udev to use the original interface names by clearing the naming rules generate file with the below command.
 
 `rm /etc/udev/rules.d/70-persistent-net.rules`
