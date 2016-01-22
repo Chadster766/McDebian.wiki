@@ -39,11 +39,11 @@ wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicud
 
 5) **Recommended:** Disable AC protocol on the 2.4Ghz wireless (AFAIK AC protocol was never specified for 2.4Ghz frequency)
 
-WRT1900AC V1:
+**WRT1900AC V1:**
 
 `sed -i s/ieee80211ac=1/ieee80211ac=0/g /etc/hostapd/wlan0.conf`
 
-WRT1900AC V2 and WRT1200AC:
+**WRT1900AC V2 and WRT1200AC:**
 
 `sed -i s/ieee80211ac=1/ieee80211ac=0/g /etc/hostapd/wlan1.conf`
 
