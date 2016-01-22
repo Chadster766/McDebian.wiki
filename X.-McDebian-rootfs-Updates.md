@@ -54,6 +54,6 @@ rm /etc/cron.hourly/mcdebian
 mv /usr/sbin/free_mem_caches /etc/cron.hourly
 ```
 
-6) Reboot the router.
+7) Reboot the router.
 
 `reboot`
