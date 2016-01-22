@@ -47,6 +47,13 @@ WRT1900AC V2 and WRT1200AC:
 
 `sed -i s/ieee80211ac=1/ieee80211ac=0/g /etc/hostapd/wlan1.conf`
 
+6) Correct the bad implementation of the hourly cron job to free up memory caches.
+
+```
+rm /etc/cron.hourly/mcdebian
+mv /usr/sbin/free_mem_caches /etc/cron.hourly
+```
+
 6) Reboot the router.
 
 `reboot`
