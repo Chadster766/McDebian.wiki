@@ -77,9 +77,38 @@ mv /usr/sbin/free_mem_caches /etc/cron.hourly
 
 ### Update instructions:
 
-1) Download the rootfs update.
+1) Login SSH into your router.
+
+2) Change to the root directory.
+
+`cd /`
+
+3) Download the rootfs update.
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v1_0_1.gz
+```
+
+4) **If a WRT1900AC V1 that was initially setup by reversing the eth0, eth1, wlan0 and wlan1 interfaces change them back before applying the rootfs update:**
+
+```
+mv /etc/hostapd/wlan0.conf /etc/hostapd/wlan0.conf.bak
+mv /etc/hostapd/wlan1.conf /etc/hostapd/wlan0.conf
+mv /etc/hostapd/wlan0.conf.bak /etc/hostapd/wlan1.conf
+
+sed -i s/wlan1/wlan0/ /etc/hostapd/wlan0.conf
+sed -i s/wlan0/wlan1/ /etc/hostapd/wlan1.conf
+
+sed -i s/eth1/eth1.bak/g /etc/network/interfaces
+sed -i s/eth0/eth1/g /etc/network/interfaces
+sed -i s/eth1.bak/eth0/g /etc/network/interfaces
+
+sed -i s/eth0/eth1/g /etc/iptables.up.rules
+sed -i s/eth0/eth1/g /etc/ip6tables.up.rules
+
+sed -i s/eth0/eth1/g /etc/dibbler/client.conf
+sed -i s/eth0/eth1/g /etc/dibbler/mcdebian-set-mac
+
+sed -i s/eth0/eth1/g /etc/sysctl.conf
 ```
 
