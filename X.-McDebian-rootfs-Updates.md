@@ -67,3 +67,12 @@ mv /usr/sbin/free_mem_caches /etc/cron.hourly
 ## rootfs V1.0.1
 
 ### Fixes:
+
+1. Correctly implements the hourly cron job to free up memory caches.
+2. Wireless driver code to solve the ampdu error appearing in journal. This could solve the delayed wireless performance issue.
+
+### Additions:
+
+ 1. Francis Pereira's systemd\udev service and rule scripts have been added to standardize Ethernet and Wireless interface names so documentation can be constant across WRT1900\1200AC router models. This has the added benefit of keeping the eth0, eth1, wlan0 and wlan1 interfaces from being renamed after interface configuration changes.
+
+
