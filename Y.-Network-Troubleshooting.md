@@ -40,6 +40,9 @@ Dec 31 18:00:19 MCDEBIAN systemd-udevd[2159]: renamed network interface wlan0 to
 
 The solution is simple. Force udev to use the original interface names by clearing the naming rules generate file with the below command. 
 
-`rm /etc/udev/rules.d/70-persistent-net.rules`
+```
+rm /etc/udev/rules.d/70-persistent-net.rules
+touch /etc/udev/rules.d/70-persistent-net.rules
+```
 
 We are looking into better ways to manage the rules generator and how udev names devices.
