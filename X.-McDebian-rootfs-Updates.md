@@ -75,4 +75,11 @@ mv /usr/sbin/free_mem_caches /etc/cron.hourly
 
  1. Francis Pereira's systemd\udev service and rule scripts have been added to standardize Ethernet and Wireless interface names so documentation can be constant across WRT1900\1200AC router models. This has the added benefit of keeping the eth0, eth1, wlan0 and wlan1 interfaces from being renamed after interface configuration changes.
 
+### Update instructions:
+
+1) Download the rootfs update.
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v1_0_1.gz
+```
 
