@@ -62,3 +62,8 @@ mv /usr/sbin/free_mem_caches /etc/cron.hourly
 7) Reboot the router.
 
 `reboot`
+
+***
+## rootfs V1.0.1
+
+### Fixes:
