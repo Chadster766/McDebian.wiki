@@ -89,7 +89,7 @@ mv /usr/sbin/free_mem_caches /etc/cron.hourly
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v1_0_1.gz
 ```
 
-4) **If a WRT1900AC V1 that was initially setup by reversing the eth0, eth1, wlan0 and wlan1 interfaces change them back before applying the rootfs update:**
+4) **If the router is a WRT1900AC V1 that was initially setup by reversing the eth0, eth1, wlan0 and wlan1 interfaces change them back before applying the rootfs update:**
 
 ```
 mv /etc/hostapd/wlan0.conf /etc/hostapd/wlan0.conf.bak
@@ -112,3 +112,14 @@ sed -i s/eth0/eth1/g /etc/dibbler/mcdebian-set-mac
 sed -i s/eth0/eth1/g /etc/sysctl.conf
 ```
 
+5) Apply update to rootfs.
+
+`tar zxf mcdebian-rootfs-update-v1_0_0.gz`
+
+6) Clear the current udev interface naming rules before you reboot.
+
+`rm /etc/udev/rules.d/70-persistent-net.rules`
+
+7) Reboot the router. **If the router is a WRT1900AC V1 you will have to manually power off and back on again 30 seconds after reboot.**
+
+`reboot`
