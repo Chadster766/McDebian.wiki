@@ -120,6 +120,8 @@ sed -i s/eth0/eth1/g /etc/sysctl.conf
 
 `rm /etc/udev/rules.d/70-persistent-net.rules`
 
-7) Reboot the router. **If the router is a WRT1900AC V1 you will have to do a one time manual power off and back on 30 seconds after reboot.**
+7) Reboot the router. 
+
+**If the router is a WRT1900AC V1 you will have to do a one time manual power off and back on 30 seconds after reboot.**
 
 `reboot`
