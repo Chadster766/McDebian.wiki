@@ -114,7 +114,7 @@ sed -i s/eth0/eth1/g /etc/sysctl.conf
 
 5) Apply update to rootfs.
 
-`tar zxf mcdebian-rootfs-update-v1_0_0.gz`
+`tar zxf mcdebian-rootfs-update-v1_0_1.gz`
 
 6) Clear the current udev interface naming rules before you reboot.
 
