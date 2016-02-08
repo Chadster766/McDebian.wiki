@@ -1,3 +1,5 @@
+#Rootfs Updates must be applied in sequential order.
+
 ## rootfs V1.0.0
 
 ### Fixes:
