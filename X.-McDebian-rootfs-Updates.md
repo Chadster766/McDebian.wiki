@@ -118,10 +118,7 @@ sed -i s/eth0/eth1/g /etc/sysctl.conf
 
 6) Clear the current udev interface naming rules before you reboot.
 
-```
-rm /etc/udev/rules.d/70-persistent-net.rules
-touch /etc/udev/rules.d/70-persistent-net.rules
-```
+`/etc/udev/rules.d/70-persistent-net.rules`
 
 7) Reboot the router. 
 
