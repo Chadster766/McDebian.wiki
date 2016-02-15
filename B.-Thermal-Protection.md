@@ -60,10 +60,53 @@ Adapter: Virtual device
 CPU:          +68.0 C
 ```
 
-5) Make an executable script to check the sensors and do the shutdown when 85deg C is detected.
+5) Add a systemd service for thermal or fan control.
+
+**WRT1900AC V2 and WRT1900AC**
 
 ```
-cat <<'EOF' >> /usr/sbin/thermal
+cat <<'EOF' >> /etc/systemd/system/thermalcontrol.service
+[Unit]
+Description=WRT1900AC V2 and WRT1200AC Thermal Control
+After=networking.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/thermalcontrol
+ExecStop=/usr/bin/pkill thermalcontrol
+PrivateTmp=true
+NonBlocking=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
+```
+
+**WRT1900AC V1 Only:**
+
+```
+cat <<'EOF' >> /etc/systemd/system/fancontrol.service
+[Unit]
+Description=WRT1900AC V1 Fan Control
+After=networking.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/fancontrol
+ExecStop=/usr/bin/pkill fancontrol
+PrivateTmp=true
+NonBlocking=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
+```
+5) Make an executable service script to check the sensors and preform thermal protection actions.
+
+**WRT1900AC V2 and WRT1900AC**
+
+```
+cat <<'EOF' >> /usr/local/sbin/thermalcontrol
 #!/bin/sh
 for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
         if [ $TEMP -ge 85 ]; then
@@ -86,18 +129,59 @@ for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
 done
 EOF
 ```
-`chmod +x /usr/sbin/thermal`
 
-6) Add the once a minute system cron job.
+`chmod +x /usr/local/sbin/thermalcontrol`
+
+`systemctl enable 
+
+**WRT1900AC V1 Only:**
 
 ```
-echo "* * * * * root /usr/sbin/thermal" >> /etc/cron.d/mcdebian
-chmod 644 /etc/cron.d/mcdebian
+cat <<'EOF' >> /usr/local/sbin/fancontrol
+#!/bin/sh
+
+START=80        #start fan
+STOP=75         #stop fan
+
+echo 24 > /sys/class/gpio/export
+echo out > /sys/class/gpio/gpio24/direction
+
+sleep 5
+
+while true ; do
+
+        K=`cat /sys/class/gpio/gpio24/value`
+
+        for TEMP in `cut -c 1-2 /sys/class/thermal/thermal_zone0/temp`; do
+                if [ $TEMP -ge $START ]; then
+                        if [ $K -eq 0 ]; then
+                                DATE=`date`;
+                                echo "$DATE: On Fan" >> /root/overheat.log
+                                echo `sensors|grep +` >> /root/overheat.log
+                                echo 1 > /sys/class/gpio/gpio24/value;
+                                break;
+                        fi
+                fi
+        done
+
+        for TEMP in `cut -c 1-2 /sys/class/thermal/thermal_zone0/temp`; do
+        if [ $TEMP -le $STOP ]; then
+                if [ $K -eq 1 ]; then
+                        DATE=`date`;
+                        echo "$DATE: Off Fan" >> /root/overheat.log
+                        echo `sensors|grep +` >> /root/overheat.log
+                        echo 0 > /sys/class/gpio/gpio24/value;
+                        break;
+                fi
+        fi
+        done
+        sleep 5
+done
+EOF
 ```
+`chmod +x /usr/local/sbin/fancontrol`
 
-7) Change cron default logging to only log errors otherwise the journal would be flooded with cron entries.
-
-`sed -i "s/#EXTRA_OPTS=\"\"/EXTRA_OPTS=\'-L 4\'/" /etc/default/cron`
+`systemctl enable fancontrol.service`
 
 8) Reboot
 
