@@ -2,6 +2,8 @@
 
 The Linksys WRT1900\1200 routers have temperature sensors built in. You can use those sensors to shutdown your router if one of it's components gets too hot or turn on the cooling fan if the router has one. If a thermal protection action occurs it will be logged in a file "/root/overheat.log".
 
+Thanks to @ValCher (Linksys Forum User) for providing the WRT1900AC V1 fan control gpio information and base control script.
+
 ## Add Thermal Protection
 
 1) Install lm-sensors package that is used to read the sensors.
