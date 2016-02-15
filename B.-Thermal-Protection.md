@@ -119,15 +119,6 @@ for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
         fi
 done
 sleep 30
-for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
-        if [ $TEMP -ge 85 ]; then
-                DATE=`date`;
-                echo "$DATE: Overheat shutting down system" >> /root/overheat.log
-                echo `sensors|grep +` >> /root/overheat.log
-                systemctl poweroff;
-		break;
-        fi
-done
 done
 EOF
 ```
