@@ -132,7 +132,7 @@ EOF
 
 `chmod +x /usr/local/sbin/thermalcontrol`
 
-`systemctl enable 
+`systemctl enable thermalcontrol.service`
 
 **WRT1900AC V1 Only:**
 
