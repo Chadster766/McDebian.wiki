@@ -108,6 +108,7 @@ EOF
 ```
 cat <<'EOF' >> /usr/local/sbin/thermalcontrol
 #!/bin/sh
+while true ; do
 for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
         if [ $TEMP -ge 85 ]; then
                 DATE=`date`;
@@ -126,6 +127,7 @@ for TEMP in `sensors|cut -s -d+ -f2|cut -d. -f1`; do
                 systemctl poweroff;
 		break;
         fi
+done
 done
 EOF
 ```
