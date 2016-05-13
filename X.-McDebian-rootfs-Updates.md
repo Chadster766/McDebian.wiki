@@ -123,3 +123,34 @@ sed -i s/eth0/eth1/g /etc/sysctl.conf
 7) Reboot the router. 
 
 `reboot`
+
+***
+## rootfs V1.1.0
+
+### Fixes:
+
+1. Wireless driver is upgraded to Version 10.3.0.17-20160324 and firmware of 88W8864 to version 7.2.9.2
+
+### Additions:
+
+### Update instructions:
+
+1) Login SSH into your router.
+
+2) Change to the root directory.
+
+`cd /`
+
+3) Download the rootfs update.
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v1_1_0.gz
+```
+
+4) Apply update to rootfs.
+
+`tar zxf mcdebian-rootfs-update-v1_1_0.gz`
+
+5) Reboot the router. 
+
+`reboot`
