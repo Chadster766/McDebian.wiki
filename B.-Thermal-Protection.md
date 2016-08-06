@@ -64,12 +64,12 @@ CPU:          +68.0 C
 
 5) Add a systemd service for thermal or fan control.
 
-**WRT1900AC V2 and WRT1900AC**
+**WRT1900AC V2, WRT1900ACS V1 and WRT1900AC**
 
 ```
 cat <<'EOF' >> /etc/systemd/system/thermalcontrol.service
 [Unit]
-Description=WRT1900AC V2 and WRT1200AC Thermal Control
+Description=WRT1900AC V2, WRT1900ACS V1 and WRT1200AC Thermal Control
 After=networking.service
 
 [Service]
