@@ -84,7 +84,7 @@ WantedBy=multi-user.target
 EOF
 ```
 
-5) Make an executable service script to check the sensors and preform thermal protection actions.
+6) Make an executable service script to check the sensors and preform thermal protection actions.
 
 **WRT1900AC V2, WRT1900ACS V1 and WRT1900AC**
 
@@ -110,6 +110,6 @@ EOF
 
 `systemctl enable thermalcontrol.service`
 
-6) Reboot
+7) Reboot
 
 `reboot`
