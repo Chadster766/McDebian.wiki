@@ -1,3 +1,3 @@
 ## Network Troubleshooting
 
-No issues at this time.
+No McDebian network issues at this time.
