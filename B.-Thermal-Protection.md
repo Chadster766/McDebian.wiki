@@ -84,25 +84,6 @@ WantedBy=multi-user.target
 EOF
 ```
 
-**WRT1900AC V1 Only:**
-
-```
-cat <<'EOF' >> /etc/systemd/system/fancontrol.service
-[Unit]
-Description=WRT1900AC V1 Fan Control
-After=networking.service
-
-[Service]
-Type=simple
-ExecStart=/usr/local/sbin/fancontrol
-ExecStop=/usr/bin/pkill fancontrol
-PrivateTmp=true
-NonBlocking=yes
-
-[Install]
-WantedBy=multi-user.target
-EOF
-```
 5) Make an executable service script to check the sensors and preform thermal protection actions.
 
 **WRT1900AC V2, WRT1900ACS V1 and WRT1900AC**
@@ -129,55 +110,6 @@ EOF
 
 `systemctl enable thermalcontrol.service`
 
-**WRT1900AC V1 Only:**
-
-```
-cat <<'EOF' >> /usr/local/sbin/fancontrol
-#!/bin/sh
-
-START=80        #start fan
-STOP=75         #stop fan
-
-echo 24 > /sys/class/gpio/export
-echo out > /sys/class/gpio/gpio24/direction
-
-sleep 5
-
-while true ; do
-
-        K=`cat /sys/class/gpio/gpio24/value`
-
-        for TEMP in `cut -c 1-2 /sys/class/thermal/thermal_zone0/temp`; do
-                if [ $TEMP -ge $START ]; then
-                        if [ $K -eq 0 ]; then
-                                DATE=`date`;
-                                echo "$DATE: On Fan" >> /root/overheat.log
-                                echo `sensors|grep +` >> /root/overheat.log
-                                echo 1 > /sys/class/gpio/gpio24/value;
-                                break;
-                        fi
-                fi
-        done
-
-        for TEMP in `cut -c 1-2 /sys/class/thermal/thermal_zone0/temp`; do
-        if [ $TEMP -le $STOP ]; then
-                if [ $K -eq 1 ]; then
-                        DATE=`date`;
-                        echo "$DATE: Off Fan" >> /root/overheat.log
-                        echo `sensors|grep +` >> /root/overheat.log
-                        echo 0 > /sys/class/gpio/gpio24/value;
-                        break;
-                fi
-        fi
-        done
-        sleep 5
-done
-EOF
-```
-`chmod +x /usr/local/sbin/fancontrol`
-
-`systemctl enable fancontrol.service`
-
-8) Reboot
+6) Reboot
 
 `reboot`
