@@ -105,7 +105,7 @@ EOF
 ```
 5) Make an executable service script to check the sensors and preform thermal protection actions.
 
-**WRT1900AC V2 and WRT1900AC**
+**WRT1900AC V2, WRT1900ACS V1 and WRT1900AC**
 
 ```
 cat <<'EOF' >> /usr/local/sbin/thermalcontrol
