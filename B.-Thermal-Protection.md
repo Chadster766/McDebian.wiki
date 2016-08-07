@@ -75,6 +75,10 @@ touch /etc/fancontrol
 pwmconfig
 ```
 
+3) Reboot
+
+`reboot`
+
 ###Example fancontrol settings
 ```
 root@MCDEBIAN:~# cat /etc/fancontrol
