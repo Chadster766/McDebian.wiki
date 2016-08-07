@@ -136,7 +136,7 @@ EOF
 
 `reboot`
 
-##WRT1900AC V2, WRT1900ACS V1 and WRT1900AC Overheat Shutdown 
+##WRT1900AC V2, WRT1900ACS V1 and WRT1200AC v1 Overheat Shutdown 
 
 1) Add a systemd service for overheat protection
 
