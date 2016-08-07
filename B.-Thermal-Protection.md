@@ -66,7 +66,23 @@ CPU:          +68.0 C
 
 1) Install Fancontrol application.
 
-``
+```
+cat <<'EOF' >> /etc/systemd/system/fancontrol.service
+[Unit]
+Description=WRT1900AC V1 Fan Control
+After=networking.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/fancontrol
+ExecStop=/usr/bin/pkill fancontrol
+PrivateTmp=true
+NonBlocking=yes
+
+[Install]
+WantedBy=multi-user.target
+EOF
+```
 
 2) Create the fancontrol configuration file and configure the fancontrol settings.
 
