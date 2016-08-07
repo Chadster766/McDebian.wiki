@@ -90,8 +90,8 @@ EOF
 cat <<'EOF' >> /usr/local/sbin/fancontrol
 #!/bin/sh
 
-START=80        #start fan
-STOP=75         #stop fan
+START=80        #Temperature in Celsius to start fan
+STOP=75         #Temperature in Celsius to stop fan
 
 echo 1 > /sys/class/hwmon/hwmon0/pwm1_enable
 
