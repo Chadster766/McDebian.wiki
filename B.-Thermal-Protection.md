@@ -62,9 +62,22 @@ Adapter: Virtual device
 CPU:          +68.0 C
 ```
 
-5) Add a systemd service for thermal or fan control.
+##WRT1900AC V1 Fancontrol
 
-**WRT1900AC V2, WRT1900ACS V1 and WRT1900AC**
+1) Install Fancontrol application.
+
+`apt-get install fancontrol`
+
+2) Create the fancontrol configuration file and configure the fancontrol settings.
+
+```
+touch /etc/fancontrol
+pwmconfig
+```
+
+##WRT1900AC V2, WRT1900ACS V1 and WRT1900AC Overheat Shutdown 
+
+1) Add a systemd service for overheat protection
 
 ```
 cat <<'EOF' >> /etc/systemd/system/thermalcontrol.service
@@ -84,10 +97,7 @@ WantedBy=multi-user.target
 EOF
 ```
 
-6) Make an executable service script to check the sensors and preform thermal protection actions.
-
-**WRT1900AC V2, WRT1900ACS V1 and WRT1900AC**
-
+2) Create the on overheat shutdown script.
 ```
 cat <<'EOF' >> /usr/local/sbin/thermalcontrol
 #!/bin/sh
@@ -110,6 +120,6 @@ EOF
 
 `systemctl enable thermalcontrol.service`
 
-7) Reboot
+3) Reboot
 
 `reboot`
