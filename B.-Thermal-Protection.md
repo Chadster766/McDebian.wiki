@@ -66,13 +66,12 @@ CPU:          +68.0 C
 
 1) Install Fancontrol application.
 
-`apt-get install fancontrol`
+``
 
 2) Create the fancontrol configuration file and configure the fancontrol settings.
 
 ```
-touch /etc/fancontrol
-pwmconfig
+
 ```
 
 3) Reboot
