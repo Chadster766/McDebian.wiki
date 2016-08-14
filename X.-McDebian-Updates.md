@@ -1,11 +1,15 @@
-#Rootfs Updates must be applied in sequential order.
+#McDebian Updates must be applied in sequential order.
 
 ***
 
 
-## rootfs
+## Update 4.4.17
 
 ### Fixes:
+1. Kernel 4.4.17 update
+2. Firmware download fix in drivers/mwlwifi/fwdl.c
+
+https://github.com/kaloz/mwlwifi/commit/03046745b6695b1be935ee698e94e01a0be100f4?diff=unified
 
 ### Additions:
 
