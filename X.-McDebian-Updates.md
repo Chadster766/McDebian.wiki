@@ -23,19 +23,13 @@ https://github.com/kaloz/mwlwifi/commit/03046745b6695b1be935ee698e94e01a0be100f4
 
 `cd /`
 
-3) Download the rootfs update.
+3) Download the McDebian update.
 
 ```
 No McDebian update at this time.
 ```
 
-If you see the below error run command `apt-get install --reinstall libicu52`
-
-```
-wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicudata.so.52: Unable to run arch-specific checks
-```
-
-4) Apply update to rootfs.
+4) Apply update.
 
 `No McDebian update at this time.`
 
