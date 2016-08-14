@@ -6,14 +6,14 @@
 ## Update 4.4.17
 
 ### Fixes:
-1. Kernel 4.4.17 update
-2. Firmware download fix in drivers/mwlwifi/fwdl.c
-
-https://github.com/kaloz/mwlwifi/commit/03046745b6695b1be935ee698e94e01a0be100f4?diff=unified
 
 ### Additions:
 
 ### Updates:
+1. Kernel 4.4.17 update
+2. Firmware download fix in drivers/mwlwifi/fwdl.c
+
+https://github.com/kaloz/mwlwifi/commit/03046745b6695b1be935ee698e94e01a0be100f4?diff=unified
 
 ### Update instructions:
 
