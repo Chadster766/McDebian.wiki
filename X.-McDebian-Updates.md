@@ -36,7 +36,7 @@ wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicud
 
 4) Apply update.
 
-`No McDebian update at this time.`
+`This update is in beta at this time.`
 
 5) Reboot the router. 
 
