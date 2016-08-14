@@ -26,7 +26,7 @@ https://github.com/kaloz/mwlwifi/commit/03046745b6695b1be935ee698e94e01a0be100f4
 3) Download the McDebian update.
 
 ```
-No McDebian update at this time.
+This update is in beta at this time.
 ```
 If you see the below error run command `apt-get install --reinstall libicu52`
 
