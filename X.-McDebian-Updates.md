@@ -3,7 +3,7 @@
 ***
 
 
-## Update 4.4.17
+## Update 4.4.18
 
 ### Fixes:
 1. Firmware download fix in drivers/mwlwifi/fwdl.c
