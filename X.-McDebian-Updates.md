@@ -5,7 +5,7 @@
 ## Update 4.7.5
 
 ### Fixes:
-1. The updated wireless driver makes McDebian compatible with the WRT1x00AC\S V2 models.
+1. The updated wireless driver makes McDebian compatible with the WRT1x00AC\S V2 router models.
 
 ### Additions:
 
