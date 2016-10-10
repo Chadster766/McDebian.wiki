@@ -128,11 +128,12 @@ Increasing the u-boot kernel size envars is only required for the WRT1900AC V1. 
 
 ## wget Notes:
 
-If you see the below error:
+If you see this wget error:
 
 ```
 wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicudata.so.52: Unable to run arch-specific checks
 ```
 
-Run command the below command to resolve it:
+Run command this command to resolve it:
+
 `apt-get install --reinstall libicu52`
