@@ -2,43 +2,65 @@
 
 ***
 
-
-## Update 4.4.18
+## Update 4.7.5
 
 ### Fixes:
-1. Firmware download fix in drivers/mwlwifi/fwdl.c
-
-https://github.com/kaloz/mwlwifi/commit/03046745b6695b1be935ee698e94e01a0be100f4?diff=unified
 
 ### Additions:
 
 ### Updates:
-1. Kernel 4.4.17 update
-1. Kernel 4.4.18 update
+1. Kernel 4.7.5 update
+1. MWLWIFI driver version to 10.3.0.18-20160823-1
+1. Fixed config in /etc/fw_env.config for fw_printenv and fw_setenv
 
-### Update instructions:
+***
 
-1) Login SSH into your router.
+## Update instructions:
 
-2) Change to the root directory.
+***
 
-`cd /`
+##Installation instructions for the **_WRT1900AC V1_** from a live McDebian router:
 
-3) Download the McDebian update.
+1) Download Kernel 4.7.5 McDebian firmware and it's corresponding rootfs modules.
+```
+cd /
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_7_5.gz
+tar zxf mcdebian-rootfs-update-v4_7_5.gz
+```
+
+2) Make sure that running fw_printenv command completes without a CRC error before proceeding.
+
+`fw_printenv`
+
+3) Set the WRT1900AC V1 u-boot kernel envars so u-boot can properly calculate the larger kernels CRC value to avoid a CRC boot error.
 
 ```
-This update is in beta at this time.
+fw_setenv pri_kern_size 0x405000
+fw_setenv alt_kern_size 0x405000
 ```
+
+4) Erase and write the McDebian Kernel 4.7.5 firmware to both primary and secondary image locations in nand flash.
+
+```
+flash_erase /dev/mtd4 0 0
+flash_erase /dev/mtd6 0 0
+nandwrite -p /dev/mtd4 McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
+nandwrite -p /dev/mtd6 McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
+```
+
+5) Remove older McDebian kernel version modules.
+`rm -rf /lib/modules/4.4.16`
+
+6) The new mwlwifi driver for the 5Ghz no longer supports setting "[MAX-MPDU-7991]" so it must be removed if used.
+`sed -i s/"\[MAX-MPDU-7991\]"//g /etc/hostapd/wlan0.conf`
+
+***
+
+## wget Notes:
+
 If you see the below error run command `apt-get install --reinstall libicu52`
 
 ```
 wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicudata.so.52: Unable to run arch-specific checks
 ```
-
-4) Apply update.
-
-`This update is in beta at this time.`
-
-5) Reboot the router. 
-
-`reboot`
