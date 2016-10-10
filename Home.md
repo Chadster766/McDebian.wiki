@@ -30,7 +30,7 @@ To provide an advanced, powerful and customizable Linux router system that has:
 1. WRT1900ACS V1
 1. WRT1900ACS V2
 
-## **_Router models WRT1900ACS V2 and WRT1200AC V2 will run V4.4.16 but require McDebian V4.7.5 update to then be applied._**
+## **_Router models WRT1900ACS V2 and WRT1200AC V2 will run V4.4.16 but require McDebian V4.7.5 update._**
 
 -
 
