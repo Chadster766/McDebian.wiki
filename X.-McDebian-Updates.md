@@ -20,6 +20,8 @@
 
 ***
 
+## **_The router must be running McDebian V4.4.16 in order to apply the V4.7.5 update. Router models WRT1900ACS V2 and WRT1200AC V2 will run V4.4.16 but the wireless will only work once McDebian V4.7.5 update is applied._**
+
 ##Installation instructions for the **_WRT1900AC V1_** from a live McDebian router:
 
 1) Download Kernel 4.7.5 McDebian firmware and it's corresponding rootfs modules.
