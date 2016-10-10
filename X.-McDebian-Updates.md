@@ -5,6 +5,7 @@
 ## Update 4.7.5
 
 ### Fixes:
+1. The updated wireless driver makes McDebian compatible with the WRT1x00AC\S V2 models.
 
 ### Additions:
 
@@ -22,6 +23,7 @@
 ##Installation instructions for the **_WRT1900AC V1_** from a live McDebian router:
 
 1) Download Kernel 4.7.5 McDebian firmware and it's corresponding rootfs modules.
+
 ```
 cd /
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
@@ -50,9 +52,11 @@ nandwrite -p /dev/mtd6 McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
 ```
 
 5) Remove older McDebian kernel version modules.
+
 `rm -rf /lib/modules/4.4.16`
 
 6) The new mwlwifi driver for the 5Ghz no longer supports setting "[MAX-MPDU-7991]" so it must be removed if used.
+
 `sed -i s/"\[MAX-MPDU-7991\]"//g /etc/hostapd/wlan0.conf`
 
 ***
