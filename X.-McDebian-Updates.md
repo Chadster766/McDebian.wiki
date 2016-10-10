@@ -5,7 +5,7 @@
 ## Update 4.7.5
 
 ### Fixes:
-1. The updated wireless driver makes McDebian compatible with the WRT1x00AC\S V2 router models.
+1. The updated wireless driver makes McDebian compatible with the WRT1900ACS V2 and WRT1200 V2 router models.
 
 ### Additions:
 
@@ -62,13 +62,24 @@ nandwrite -p /dev/mtd6 McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
 ***
 
 ## Installation instructions for **_WRT1900AC V2, WRT1900ACS and WRT1200AC_** from a live McDebian router. 
-(For WRT1900ACS use the WRT1900AC V2 firmware)
 
 1) Download Kernel 4.7.5 McDebian firmware and it's corresponding rootfs modules.
 
+`cd /`
+
+###WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
+
 ```
-cd /
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1x00AC-Vx-FW_VER1_kernel_4_7_5.img
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V2-FW_VER1_kernel_4_7_5.img
+```
+
+###WRT1200AC V1\V2 Firmware:
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1200AC-V1-FW_VER1_kernel_4_7_5.img
+```
+
+```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_7_5.gz
 tar zxf mcdebian-rootfs-update-v4_7_5.gz
 ```
