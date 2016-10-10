@@ -61,6 +61,56 @@ nandwrite -p /dev/mtd6 McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
 
 ***
 
+## Installation instructions for **_WRT1900AC V2, WRT1900ACS and WRT1200AC_** from a live McDebian router. 
+(For WRT1900ACS use the WRT1900AC V2 firmware)
+
+1) Download Kernel 4.7.5 McDebian firmware and it's corresponding rootfs modules.
+
+```
+cd /
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1x00AC-Vx-FW_VER1_kernel_4_7_5.img
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_7_5.gz
+tar zxf mcdebian-rootfs-update-v4_7_5.gz
+```
+
+2) Erase and write the McDebian Kernel 4.7.5 firmware to both primary and secondary image locations in nand flash.
+
+```
+flash_erase /dev/mtd4 0 0
+flash_erase /dev/mtd6 0 0
+nandwrite -p /dev/mtd4 McDebian-WRT1x00AC-Vx-FW_VER1_kernel_4_7_5.img
+nandwrite -p /dev/mtd6 McDebian-WRT1x00AC-Vx-FW_VER1_kernel_4_7_5.img
+```
+
+3) Remove older McDebian kernel version modules.
+
+`rm -rf /lib/modules/4.4.16`
+
+4) The new mwlwifi driver for the 5Ghz no longer supports setting "[MAX-MPDU-7991]" so it must be removed if used.
+
+`sed -i s/"\[MAX-MPDU-7991\]"//g /etc/hostapd/wlan0.conf`
+
+5) In Kernel 4.7.2 the Ethernet interfaces are not reversed like they were in previous Kernel releases but the wlan interfaces still are. Change the McDebian udev script to map the Ethernet interfaces correctly.
+
+```
+sed -i s/ifindex_eth0=2/ifindex_eth0=3/g /etc/systemd/udev-network-interface-rules
+sed -i s/ifindex_eth1=3/ifindex_eth1=2/g /etc/systemd/udev-network-interface-rules
+```
+
+6) I've discovered that models WRT1900ACS, WRT1900AC V2 and WRT1200AC have a different mtd mapping for u-boot envars. I'm not sure why but the below change make fw_printenv and fw_setenv work.
+
+Exchanging values 0x20000 and 0x40000 in file /etc/fw_env.config solves the issue for whatever reason :smile: 
+
+`/dev/mtd1          0x0        0x20000      0x40000`
+
+***
+
+## Notes: 
+
+Increasing the u-boot kernel size envars is only required for the WRT1900AC V1. The rest of the WRT router models u-boot kernel size envars are large enough.
+
+***
+
 ## wget Notes:
 
 If you see the below error run command `apt-get install --reinstall libicu52`
