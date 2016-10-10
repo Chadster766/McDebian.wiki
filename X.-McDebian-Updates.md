@@ -90,7 +90,7 @@ nandwrite -p /dev/mtd6 McDebian-WRT1x00AC-Vx-FW_VER1_kernel_4_7_5.img
 
 `sed -i s/"\[MAX-MPDU-7991\]"//g /etc/hostapd/wlan0.conf`
 
-5) In Kernel 4.7.2 the Ethernet interfaces are not reversed like they were in previous Kernel releases but the wlan interfaces still are. Change the McDebian udev script to map the Ethernet interfaces correctly.
+5) In Kernel 4.7.5 the Ethernet interfaces are not reversed like they were in previous Kernel releases but the wlan interfaces still are. Change the McDebian udev script to map the Ethernet interfaces correctly.
 
 ```
 sed -i s/ifindex_eth0=2/ifindex_eth0=3/g /etc/systemd/udev-network-interface-rules
