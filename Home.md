@@ -33,9 +33,11 @@ To provide an advanced, powerful and customizable Linux router system that has:
 ## McDebian Update V4.7.5 is compatible with the below Linksys WRT models:
 
 1. WRT1900AC V1
-2. WRT1900AC V2
-3. WRT1200AC V1\V2
-4. WRT1900ACS V1\V2
+1. WRT1900AC V2
+1. WRT1200AC V1
+1. WRT1200AC V2
+1. WRT1900ACS V1
+1. WRT1900ACS V2
 
 -
 
