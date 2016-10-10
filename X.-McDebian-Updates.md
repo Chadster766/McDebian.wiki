@@ -22,6 +22,8 @@
 
 ## **_The router must be running McDebian V4.4.16 in order to apply the V4.7.5 update._**
 
+[wget Notes](https://github.com/Chadster766/McDebian/wiki/X.-McDebian-Updates#wget-notes)
+
 ##Installation instructions for the **_WRT1900AC V1_** from a live McDebian router:
 
 1) Download Kernel 4.7.5 McDebian firmware and it's corresponding rootfs modules.
