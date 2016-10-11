@@ -38,6 +38,6 @@ Add this entry to the bottom of the file:
 
 `reboot`
 
-###After this configuration change monitoring the journalctl you should see only DHCP Request to the multicast 255.255.255.255 address.
+###After this configuration change, monitoring the journalctl you should see only DHCP Request to the multicast 255.255.255.255 address.
 
 ---
