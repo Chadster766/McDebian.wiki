@@ -128,6 +128,29 @@ Increasing the u-boot kernel size envars is only required for the WRT1900AC V1. 
 
 ***
 
+## Notes on creating a clean USB Drive for a router that already has McDebian 4.7.5 firmware loaded
+
+```
+mkfs.ext4 /dev/sdb1
+mount /dev/sdb1 /mnt/usbkey
+
+cd /root/McDebian/McDebian-rootfs-baselines
+
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs/mcdebian-router-WRT-1900-1200-Kernel_4_4_16-base.gz
+tar zxf /root/McDebian/McDebian-rootfs-baselines/mcdebian-router-WRT-1900-1200-Kernel_4_4_16-base.gz -C /mnt/usbkey
+
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_7_5.gz
+tar zxf /root/McDebian/McDebian-rootfs-baselines/mcdebian-rootfs-update-v4_7_5.gz -C /mnt/usbkey
+
+rm -rf /mnt/usbkey/lib/modules/4.4.16
+
+sed -i s/"\[MAX-MPDU-7991\]"//g /mnt/usbkey/etc/hostapd/wlan0.conf
+ 
+sed -i s/ifindex_eth0=2/ifindex_eth0=3/g /mnt/usbkey/etc/systemd/udev-network-interface-rules
+sed -i s/ifindex_eth1=3/ifindex_eth1=2/g /mnt/usbkey/etc/systemd/udev-network-interface-rules
+```
+
+
 ## wget Notes:
 
 If you see this wget error:
