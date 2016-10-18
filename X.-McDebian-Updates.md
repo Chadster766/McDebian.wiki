@@ -128,7 +128,7 @@ Increasing the u-boot kernel size envars is only required for the WRT1900AC V1. 
 
 ***
 
-## Notes on creating a clean USB Drive for a router that already has McDebian 4.7.5 firmware loaded
+## Notes on creating a clean rootfs USB Drive for a router that already has McDebian 4.7.5 firmware loaded
 
 ```
 mkfs.ext4 /dev/sdb1
