@@ -33,7 +33,7 @@ To provide an advanced, powerful and customizable Linux router system that has:
 
 ## **_Router models WRT1900ACS V2 and WRT1200AC V2 will run V4.4.16 but require the McDebian V4.7.5 update._**
 
-## **_Router model WRT3200ACM V1 will only run on a clean install of McDebian V4.8.15 rootfs._**
+## **_Router model WRT3200ACM V1 will require a clean install of McDebian V4.8.15 rootfs._**
 
 -
 
