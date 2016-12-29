@@ -323,8 +323,8 @@ tar zxf mcdebian-rootfs-update-v4_8_15-VER3.gz
 ```
 flash_erase /dev/mtd5 0 0
 flash_erase /dev/mtd7 0 0
-nandwrite -p /dev/mtd5 McDebian-WRT3200ACx-V1-FW_VER3_kernel_4_8_15.img
-nandwrite -p /dev/mtd7 McDebian-WRT3200ACx-V1-FW_VER3_kernel_4_8_15.img
+nandwrite -p /dev/mtd5 McDebian-WRT3200ACM-V1-FW_VER3_kernel_4_8_15.img
+nandwrite -p /dev/mtd7 McDebian-WRT3200ACM-V1-FW_VER3_kernel_4_8_15.img
 ```
 
 ***
