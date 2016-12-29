@@ -299,6 +299,34 @@ nandwrite -p /dev/mtd4 McDebian-WRTxx00ACx-Vx-FW_VER3_kernel_4_8_15.img
 nandwrite -p /dev/mtd6 McDebian-WRTxx00ACx-Vx-FW_VER3_kernel_4_8_15.img
 ```
 
+## Installation instructions for **_WRT3200ACM V1_** from a live McDebian router. 
+
+1) Download Kernel 4.8.15-VER3 McDebian firmware and it's corresponding rootfs modules.
+
+`cd /`
+
+###WRT3200AC V1 Firmware:
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT3200AC-V1-FW_VER3_kernel_4_8_15.img
+```
+
+###McDebian Root File System Update:
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_8_15-VER3.gz
+tar zxf mcdebian-rootfs-update-v4_8_15-VER3.gz
+```
+
+2) Erase and write the McDebian Kernel 4.8.15-VER3 firmware to both primary and secondary image locations in nand flash.
+
+```
+flash_erase /dev/mtd5 0 0
+flash_erase /dev/mtd7 0 0
+nandwrite -p /dev/mtd5 McDebian-WRT3200ACx-V1-FW_VER3_kernel_4_8_15.img
+nandwrite -p /dev/mtd7 McDebian-WRT3200ACx-V1-FW_VER3_kernel_4_8_15.img
+```
+
 ***
 
 ## wget Notes:
