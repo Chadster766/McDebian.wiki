@@ -21,7 +21,7 @@ To provide an advanced, powerful and customizable Linux router system that has:
 1. @jbsky (GitHub User)
 1. @ValCher (Linksys Forum User)
 
-## McDebian V4.4.16 is compatible with the below Linksys WRT models:
+## McDebian is compatible with the below Linksys WRT models:
 
 1. WRT1900AC V1
 1. WRT1900AC V2
