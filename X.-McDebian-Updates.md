@@ -333,6 +333,8 @@ nandwrite -p /dev/mtd7 McDebian-WRT3200ACM-V1-FW_VER3_kernel_4_8_15.img
 
 ### Fixes:
 
+1. EU country code no longer required for mwlwifi in the driver version.
+
 ### Additions:
 
 ### Updates:
