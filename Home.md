@@ -31,8 +31,10 @@ To provide an advanced, powerful and customizable Linux router system that has:
 1. WRT1900ACS V2
 1. WRT3200ACM V1
 
--
+
+***
+
 
 **Please email me if you would like to be part of the development team or would like Contributor access to this GitHub.**
 
-###[How I made McDebian](https://github.com/Chadster766/McDebian/wiki/Z.-How-I-made-McDebian)
+### [How I made McDebian](https://github.com/Chadster766/McDebian/wiki/Z.-How-I-made-McDebian)
