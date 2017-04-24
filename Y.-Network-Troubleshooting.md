@@ -1,10 +1,10 @@
 # Network Troubleshooting
 
----
+***
 
 ## WAN disconnecting upon DHCP IP Address renewal.
 
-##**_Journal Example:_**
+## **_Journal Example:_**
 
 ```
 Oct 10 18:23:13 MCDEBIAN dhclient[2758]: DHCPREQUEST on eth0 to 10.168.xxx.xxx port 67
@@ -26,7 +26,7 @@ Notice the multicast DHCPREQUEST "DHCPREQUEST on eth0 to 255.255.255.255 port 67
 
 IMO this means the ISP DHCP Server is configure to not except unicast DHCP Requests.
 
-##**_Solution:_**
+## **_Solution:_**
 
 Configure the router's dhcp client to only send multicast DHCP requests:
 
@@ -38,6 +38,6 @@ Add this entry to the bottom of the file:
 
 `reboot`
 
-###After this configuration change, monitoring the journalctl you should see only DHCP Request to the multicast 255.255.255.255 address.
+### After this configuration change, monitoring the journalctl you should see only DHCP Request to the multicast 255.255.255.255 address.
 
----
+***
