@@ -60,7 +60,7 @@ Adapter: Virtual device
 CPU:          +68.0 C
 ```
 
-##WRT1900AC V1 Fancontrol
+## WRT1900AC V1 Fancontrol
 
 1) Install Debian fancontrol package
 
@@ -89,7 +89,7 @@ MINSTART= hwmon0/pwm1=0
 MINSTOP= hwmon0/pwm1=0
 MAXPWM=hwmon0/pwm1=255
 ```
-##WRT3200ACM V1, WRT1900AC V2, WRT1900ACS V1\V2 and WRT1200AC V1\V2 Overheat Shutdown 
+## WRT3200ACM V1, WRT1900AC V2, WRT1900ACS V1\V2 and WRT1200AC V1\V2 Overheat Shutdown 
 
 1) Add a systemd service for overheat protection
 
