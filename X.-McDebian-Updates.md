@@ -1,4 +1,4 @@
-#McDebian Updates must be applied in sequential order.
+# McDebian Updates must be applied in sequential order.
 
 ***
 
@@ -71,19 +71,19 @@ nandwrite -p /dev/mtd6 McDebian-WRT1900AC-V1-FW_VER1_kernel_4_7_5.img
 
 `cd /`
 
-###WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
+### WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V2-FW_VER1_kernel_4_7_5.img
 ```
 
-###WRT1200AC V1\V2 Firmware:
+### WRT1200AC V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1200AC-V1-FW_VER1_kernel_4_7_5.img
 ```
 
-###McDebian Root File System Update:
+### McDebian Root File System Update:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_7_5.gz
@@ -197,19 +197,19 @@ nandwrite -p /dev/mtd6 McDebian-WRT1900AC-V1-FW_VER1_kernel_4_8_15.img
 
 `cd /`
 
-###WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
+### WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V2-FW_VER1_kernel_4_8_15.img
 ```
 
-###WRT1200AC V1\V2 Firmware:
+### WRT1200AC V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1200AC-V1-FW_VER1_kernel_4_8_15.img
 ```
 
-###McDebian Root File System Update:
+### McDebian Root File System Update:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_8_15.gz
@@ -265,25 +265,25 @@ MWIFIEX_SDIO
 
 `cd /`
 
-###WRT1900AC V1 Firmware:
+### WRT1900AC V1 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V1-FW_VER3_kernel_4_8_15.img
 ```
 
-###WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
+### WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V2-FW_VER3_kernel_4_8_15.img
 ```
 
-###WRT1200AC V1\V2 Firmware:
+### WRT1200AC V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1200AC-V1-FW_VER3_kernel_4_8_15.img
 ```
 
-###McDebian Root File System Update:
+### McDebian Root File System Update:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_8_15-VER3.gz
@@ -350,25 +350,25 @@ nandwrite -p /dev/mtd7 McDebian-WRT3200ACM-V1-FW_VER3_kernel_4_8_15.img
 
 `cd /`
 
-###WRT1900AC V1 Firmware:
+### WRT1900AC V1 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V1-FW_VER1_kernel_4.9.12.img
 ```
 
-###WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
+### WRT1900AC V2 and WRT1900ACS V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1900AC-V2-FW_VER1_kernel_4.9.12.img
 ```
 
-###WRT1200AC V1\V2 Firmware:
+### WRT1200AC V1\V2 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT1200AC-V1-FW_VER1_kernel_4.9.12.img
 ```
 
-###McDebian Root File System Update:
+### McDebian Root File System Update:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4.9.12-VER1.gz
@@ -390,13 +390,13 @@ nandwrite -p /dev/mtd6 McDebian-WRTxx00ACx-Vx-FW_VE13_kernel_4.9.12.img
 
 `cd /`
 
-###WRT3200AC V1 Firmware:
+### WRT3200AC V1 Firmware:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-WRT3200AC-V1-FW_VER1_kernel_4.9.12.img
 ```
 
-###McDebian Root File System Update:
+### McDebian Root File System Update:
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_9_12-VER1.gz
