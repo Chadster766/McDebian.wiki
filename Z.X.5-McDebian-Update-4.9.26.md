@@ -102,3 +102,14 @@ nandwrite -p /dev/mtd7 McDebian-WRT3200ACM-V1-FW_VER1_kernel_4.9.26.img
 3) Remove older McDebian kernel version modules.
 
 `rm -rf /lib/modules/4.9.12`
+
+4) Download and install wpa-supplicant_2.6.0-1_armhf.deb.
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/packages/wpa-supplicant_2.6.0-1_armhf.deb
+dpkg -i supplicant_2.6.0-1_armhf.deb
+```
+
+5) Reboot router.
+
+`reboot`
