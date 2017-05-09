@@ -12,7 +12,7 @@
 ***
 
 # Notes:
-##wget
+## wget
 If you see this wget error:
 
 ```
@@ -24,7 +24,7 @@ Run this command to resolve it:
 `apt-get install --reinstall libicu52`
 
 ***
-##fw_printenv and fw_setenv
+## fw_printenv and fw_setenv
 I've discovered that models WRT1900ACS, WRT1900AC V2 and WRT1200AC have a different mtd mapping for u-boot envars. I'm not sure why but the below change make fw_printenv and fw_setenv work.
 
 Exchanging values 0x20000 and 0x40000 in file /etc/fw_env.config solves the issue for whatever reason :smile: 
