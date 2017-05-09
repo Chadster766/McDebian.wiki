@@ -60,6 +60,17 @@ nandwrite -p /dev/mtd6 McDebian-WRTxx00ACx-Vx-FW_VE13_kernel_4.9.26.img
 
 `rm -rf /lib/modules/4.9.12`
 
+4) Download and install wpa-supplicant_2.6.0-1_armhf.deb.
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/packages/wpa-supplicant_2.6.0-1_armhf.deb
+dpkg -i supplicant_2.6.0-1_armhf.deb
+```
+
+5) Reboot router.
+
+`reboot`
+
 ## Installation instructions for **_WRT3200ACM V1_** from a live McDebian router. 
 
 1) Download McDebian 4.9.26 firmware and rootfs update.
