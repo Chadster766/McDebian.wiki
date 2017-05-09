@@ -1,4 +1,4 @@
-# McDebian Updates must be applied in sequential order.
+# McDebian Updates
 
 ***
 
