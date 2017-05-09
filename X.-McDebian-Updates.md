@@ -3,7 +3,7 @@
 ***
 
 ## Update 4.7.5
-[[Update 4.7.5|Z.X.1 McDebian Update 4.7.5]]
+[[##Update 4.7.5|Z.X.1 McDebian Update 4.7.5]]
 ### Fixes:
 1. The updated wireless driver makes McDebian compatible with the WRT1900ACS V2 and WRT1200 V2 router models.
 
