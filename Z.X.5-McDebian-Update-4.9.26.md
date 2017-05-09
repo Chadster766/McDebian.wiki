@@ -1,4 +1,4 @@
-# Update 4.9.26 (WIP)
+# Update 4.9.26
 
 ### Fixes:
 
