@@ -64,7 +64,7 @@ nandwrite -p /dev/mtd6 McDebian-WRTxx00ACx-Vx-FW_VE13_kernel_4.9.26.img
 
 ```
 wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/packages/wpa-supplicant_2.6.0-1_armhf.deb
-dpkg -i supplicant_2.6.0-1_armhf.deb
+dpkg -i wpa-supplicant_2.6.0-1_armhf.deb
 ```
 
 5) Reboot router.
