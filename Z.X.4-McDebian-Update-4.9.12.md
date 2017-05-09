@@ -53,7 +53,7 @@ nandwrite -p /dev/mtd4 McDebian-WRTxx00ACx-Vx-FW_VER1_kernel_4.9.12.img
 nandwrite -p /dev/mtd6 McDebian-WRTxx00ACx-Vx-FW_VE13_kernel_4.9.12.img
 ```
 
-5) Remove older McDebian kernel version modules.
+3) Remove older McDebian kernel version modules.
 
 `rm -rf /lib/modules/4.8.15`
 
@@ -85,6 +85,6 @@ nandwrite -p /dev/mtd5 McDebian-WRT3200ACM-V1-FW_VER1_kernel_4.9.12.img
 nandwrite -p /dev/mtd7 McDebian-WRT3200ACM-V1-FW_VER1_kernel_4.9.12.img
 ```
 
-5) Remove older McDebian kernel version modules.
+3) Remove older McDebian kernel version modules.
 
 `rm -rf /lib/modules/4.8.15`
