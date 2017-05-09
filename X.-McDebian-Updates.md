@@ -7,7 +7,6 @@
 **WRT1900AC V1 Updates:**
 1. [[Update 4.7.5|Z.X.1 McDebian Update 4.7.5]]
 1. [[Update 4.8.15|Z.X.2 McDebian Update 4.8.15]]
-1. [[Update 4.8.15 VER3|Z.X.3 McDebian Update 4.8.15 VER3]]
 1. [[Update 4.9.12|Z.X.4 McDebian Update 4.9.12]]
 1. [[Update 4.9.26|Z.X.5 McDebian Update 4.9.26]]
 
