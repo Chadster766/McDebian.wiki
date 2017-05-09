@@ -3,7 +3,7 @@
 ***
 
 ## Update 4.7.5
-
+[[Update 4.7.5|Z.X.1 McDebian Update 4.7.5]]
 ### Fixes:
 1. The updated wireless driver makes McDebian compatible with the WRT1900ACS V2 and WRT1200 V2 router models.
 
@@ -425,5 +425,3 @@ wget: error while loading shared libraries: /usr/lib/arm-linux-gnueabihf/libicud
 Run this command to resolve it:
 
 `apt-get install --reinstall libicu52`
-
-[[test-internal-link|_-Update-testpage.md]]
