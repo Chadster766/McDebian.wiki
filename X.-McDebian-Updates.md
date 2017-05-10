@@ -4,7 +4,8 @@
 
 ## Table of Contents
 
-**WRT1900AC V1 Updates:**
+**WRT1900AC V1 Updates:** 
+### (4.7.5 is required before installing any other WRT1900AC V1 updates)
 1. [[Update 4.7.5|Z.X.1 McDebian Update 4.7.5]]
 1. [[Update 4.8.15|Z.X.2 McDebian Update 4.8.15]]
 1. [[Update 4.9.12|Z.X.4 McDebian Update 4.9.12]]
