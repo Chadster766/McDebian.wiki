@@ -1,6 +1,6 @@
 ## Debian Thermal Protection
 
-The Linksys WRT3200\1900\1200 routers have temperature sensors built in. You can use those sensors to shutdown your router if one of it's components gets too hot or turn on the cooling fan if the router has one. If a thermal protection action occurs it will be logged in a file "/root/overheat.log".
+The Linksys WRT3200\1900\1200 routers have temperature sensors built in. You can use those sensors to shutdown your router if one of it's components gets too hot or turn on the cooling fan if the router has one. In most cases you just want to log the events so you can add cooling if required. If a thermal protection action occurs it will be logged in a file "/root/overheat.log".
 
 ## Add Thermal Protection
 
