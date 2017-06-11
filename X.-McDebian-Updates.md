@@ -11,9 +11,11 @@
 1. [[Update 4.8.15|Z.X.2 McDebian Update 4.8.15]]
 1. [[Update 4.9.12|Z.X.4 McDebian Update 4.9.12]]
 1. [[Update 4.9.26|Z.X.5 McDebian Update 4.9.26]]
+1. [[Update 4.9.31|Z.X.6 McDebian Update 4.9.31]]
 
 **WRT1200AC, WRT1900AC V2, WRT1900ACS and WRT3200ACM Updates:**
 1. [[Update 4.9.26|Z.X.5 McDebian Update 4.9.26]]
+1. [[Update 4.9.31|Z.X.6 McDebian Update 4.9.31]]
 
 ***
 
