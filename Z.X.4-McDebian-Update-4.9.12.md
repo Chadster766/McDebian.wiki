@@ -72,8 +72,8 @@ wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downl
 ### McDebian Root File System Update:
 
 ```
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4_9_12-VER1.gz
-tar zxf mcdebian-rootfs-update-v4_9_12-VER1.gz
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-update-v4.9.12-VER1.gz
+tar zxf mcdebian-rootfs-update-v4.9.12-VER1.gz
 ```
 
 2) Erase and write the McDebian Kernel 4.9.12 firmware to both primary and secondary image locations in nand flash.
