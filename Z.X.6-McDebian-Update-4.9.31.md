@@ -63,7 +63,14 @@ wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downl
 dpkg -i wpa-supplicant_2.6.0-1_armhf.deb
 ```
 
-5) Reboot router.
+5) If you skipped McDebian update 4.9.26 then download and install hostapd 2.6.
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/packages/McDebian-hostapd-2.6.tar.gz
+tar zxf McDebian-hostapd-2.6.tar.gz
+```
+
+6) Reboot router.
 
 `reboot`
 
@@ -106,6 +113,13 @@ wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downl
 dpkg -i wpa-supplicant_2.6.0-1_armhf.deb
 ```
 
-5) Reboot router.
+5) If you skipped McDebian update 4.9.26 then download and install hostapd 2.6.
+
+```
+wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/packages/McDebian-hostapd-2.6.tar.gz
+tar zxf McDebian-hostapd-2.6.tar.gz
+```
+
+6) Reboot router.
 
 `reboot`
