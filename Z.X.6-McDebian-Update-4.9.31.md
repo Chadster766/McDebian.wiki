@@ -49,7 +49,7 @@ tar zxf mcdebian-rootfs-update-v4.9.31-VER1.gz
 flash_erase /dev/mtd4 0 0
 flash_erase /dev/mtd6 0 0
 nandwrite -p /dev/mtd4 McDebian-WRTxx00ACx-Vx-FW_VER1_kernel_4.9.31.img
-nandwrite -p /dev/mtd6 McDebian-WRTxx00ACx-Vx-FW_VE13_kernel_4.9.31.img
+nandwrite -p /dev/mtd6 McDebian-WRTxx00ACx-Vx-FW_VER1_kernel_4.9.31.img
 ```
 
 3) Remove older McDebian kernel version modules.
