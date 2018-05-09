@@ -16,7 +16,10 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 1. [TFTP Server](http://tftpd32.jounin.net/tftpd32_download.html)
 1. Linux x64 PC or VM (Example: Debian, Ubuntu, etc...)
 
+### Download the version of u-boot for your WRT hardware version, kwboot and kwboot-patched
 
+1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/
+1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64
 
 
 1) Disable the DHCP server.
