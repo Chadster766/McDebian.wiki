@@ -19,7 +19,8 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 ### Download the version of u-boot for your WRT hardware version, kwboot and kwboot-patched
 
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/
-1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64
+1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot
+1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot-patched
 
 
 1) Disable the DHCP server.
