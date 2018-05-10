@@ -22,33 +22,12 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot-patched
 
+1) 
 
-1) Disable the DHCP server.
-
-`systemctl disable isc-dhcp-server`
-
-2) Disable IPv4 NAT and IPv4\IPv6 firewall.
+2) Load u-boot image into WRT memory via USB to TLL cable.
 
 ```
-iptables -D POSTROUTING -t nat -o eth0 -j MASQUERADE
-iptables -D INPUT -i eth0 -m state --state RELATED,ESTABLISHED -j ACCEPT
-iptables -D INPUT -i eth0 -p icmp -j ACCEPT
-
-iptables-save > /etc/iptables.up.rules
-
-ip6tables -D INPUT -i eth0 -m state --state RELATED,ESTABLISHED -j ACCEPT
-ip6tables -D INPUT -i eth0 -p ipv6-icmp -j ACCEPT
-ip6tables -D INPUT -i eth0 -p udp -m state --state NEW -m udp --dport 546 -j ACCEPT
-
-ip6tables-save > /etc/ip6tables.up.rules
-```
-
-3) Add Internet port to the bridge. 
-
-```
-sed -i "s/iface br0 inet static/iface br0 inet dhcp/" /etc/network/interfaces
-sed -i "s/iface eth0 inet dhcp/iface eth0 inet manual/" /etc/network/interfaces
-sed -i "s/bridge_ports eth1 wlan1 wlan0/bridge_ports eth0 eth1 wlan1 wlan0/" /etc/network/interfaces
+./kwboot-patched -f -t -p -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 /dev/ttyUSB0
 ```
 
 4) Reboot
