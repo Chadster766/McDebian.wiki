@@ -22,6 +22,22 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot-patched
 
+### If you still have access to u-boot on the WRT follow these instructions
+
+1) Get to the WRT u-boot prompt
+
+2) Start your TFTP Server
+
+3) Run command to load u-boot image to mtd0 partition
+```
+setenv serverip 192.168.1.2
+tftp 2000000 WRT3200ACM_uboot_1.0.0.bin
+nand erase 0 200000
+nand write 2000000 0 200000
+reset
+```
+
+
 1) On the Linux PC load u-boot image into WRT memory via USB to TLL cable. Turn the WRT on at the same time you press enter to run the kwboot command.
 
 ```
