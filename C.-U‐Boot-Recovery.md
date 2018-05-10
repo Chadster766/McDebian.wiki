@@ -14,6 +14,7 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 
 1. [Tera Term](https://en.osdn.jp/projects/ttssh2/releases/)
 1. [TFTP Server](http://tftpd32.jounin.net/tftpd32_download.html)
+**(Only if kwboot load is required)**
 1. Linux x64 PC or VM (Example: Debian, Ubuntu, etc...)
 
 ### Download the version of u-boot for your WRT hardware version, kwboot and kwboot-patched
@@ -36,7 +37,7 @@ nand erase 0 200000
 nand write 2000000 0 200000
 reset
 ```
-
+### If your u-boot isn't accessible at all you will need to boot the WRT with kwboot or kwboot-patched in order to load the u-boot image to mtd0 partition
 
 1) On the Linux PC load u-boot image into WRT memory via USB to TLL cable. Turn the WRT on at the same time you press enter to run the kwboot command.
 
