@@ -16,6 +16,7 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 1. [TFTP Server](http://tftpd32.jounin.net/tftpd32_download.html)
 
 **(Only if you can't access u-boot)**
+
 3. Linux x64 PC or VM (Example: Debian, Ubuntu, etc...)
 
 ### Download the version of u-boot for your WRT hardware version, kwboot and kwboot-patched
