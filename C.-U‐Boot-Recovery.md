@@ -39,9 +39,9 @@ nand erase 0 200000
 nand write 2000000 0 200000
 reset
 ```
-### If your u-boot isn't accessible at all you will need to boot the WRT with kwboot or kwboot-patched in order to load the u-boot image to mtd0 partition
+### If u-boot isn't operational you will need to boot the WRT with kwboot or kwboot-patched in order to load the u-boot image to mtd0 partition
 
-1) On the Linux PC load u-boot image into WRT memory via USB to TLL cable. Turn the WRT on at the same time you press enter to run the kwboot command.
+1) On the Linux PC load u-boot image into WRT memory via USB to TLL cable. Turn the WRT on at the same time you press enter to run the kwboot command. The timing is hard so you may have to attempt this multiple times before it loads.
 
 ```
 ./kwboot -t /dev/ttyUSB0 -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 -p
@@ -51,7 +51,17 @@ reset
 ./kwboot-patched -f -t -p -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 /dev/ttyUSB0
 ```
 
-4) Reboot
+2) Wait for kwboot to load which take a while. Be careful not to press a key to get the u-boot prompt once u-boot start otherwise you will have to do it over again. Keep in mind the point of this step it to get a u-boot prompt.
 
-`reboot`
+3) Get to the WRT u-boot prompt
 
+4) Start your TFTP Server
+
+5) Run command to load u-boot image to mtd0 partition
+```
+setenv serverip 192.168.1.2
+tftp 2000000 WRTxxxx_uboot_1.0.0.bin
+nand erase 0 200000
+nand write 2000000 0 200000
+reset
+```
