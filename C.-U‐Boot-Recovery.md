@@ -54,3 +54,11 @@ sed -i "s/bridge_ports eth1 wlan1 wlan0/bridge_ports eth0 eth1 wlan1 wlan0/" /et
 4) Reboot
 
 `reboot`
+
+showdown.extension('targetlink', function() {
+   return [{
+      type: 'html',
+      regex: /(<a [^>]+?)(>.*<\/a>)/g,
+      replace: '$1 target="_blank"$2'
+   }];
+});
