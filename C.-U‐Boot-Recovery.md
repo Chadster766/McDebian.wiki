@@ -46,13 +46,13 @@ reset
 ./kwboot-patched -f -t -p -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 /dev/ttyUSB0
 ```
 
-2) Wait for kwboot to load which takes a while. Be careful to press a key to get the u-boot prompt once u-boot start otherwise you will have to do it over again. Keep in mind the point of this step it to get a u-boot prompt.
+Wait for kwboot to load which takes a while. Be careful to press a key to get the u-boot prompt once u-boot start otherwise you will have to do it over again. Keep in mind the point of this step it to get a u-boot prompt.
 
-3) Get to the WRT u-boot prompt
+2) Get to the WRT u-boot prompt
 
-4) Start your TFTP Server
+3) Start your TFTP Server
 
-5) Run command to load u-boot image to mtd0 partition
+4) Run command to load u-boot image to mtd0 partition
 ```
 setenv serverip 192.168.1.2
 tftp 2000000 WRTxxxx_uboot_1.0.0.bin
