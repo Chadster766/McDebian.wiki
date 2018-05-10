@@ -14,6 +14,7 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 
 1. [Tera Term](https://en.osdn.jp/projects/ttssh2/releases/)
 1. [TFTP Server](http://tftpd32.jounin.net/tftpd32_download.html)
+
 **(Only if kwboot load is required)**
 1. Linux x64 PC or VM (Example: Debian, Ubuntu, etc...)
 
