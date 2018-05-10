@@ -22,7 +22,7 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot-patched
 
-### If you still have access to u-boot on the WRT follow these instructions
+### If you still have access to u-boot on the WRT follow these instructions:
 
 1) Get to the WRT u-boot prompt
 
