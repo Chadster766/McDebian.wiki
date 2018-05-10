@@ -22,11 +22,13 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot-patched
 
-1) 
-
-2) Load u-boot image into WRT memory via USB to TLL cable.
+1) On the Linux PC load u-boot image into WRT memory via USB to TLL cable. Turn the WRT on at the same time you press enter to run the kwboot command.
 
 ```
+./kwboot -t /dev/ttyUSB0 -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 -p
+
+#OR
+
 ./kwboot-patched -f -t -p -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 /dev/ttyUSB0
 ```
 
