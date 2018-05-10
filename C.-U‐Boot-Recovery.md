@@ -19,7 +19,7 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 ### Download the version of u-boot for your WRT hardware version, kwboot and kwboot-patched
 
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/
-1. [kwboot](http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot)
+1.<a href="http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot">test</a>
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot-patched
 
 
@@ -55,10 +55,3 @@ sed -i "s/bridge_ports eth1 wlan1 wlan0/bridge_ports eth0 eth1 wlan1 wlan0/" /et
 
 `reboot`
 
-showdown.extension('targetlink', function() {
-   return [{
-      type: 'html',
-      regex: /(<a [^>]+?)(>.*<\/a>)/g,
-      replace: '$1 target="_blank"$2'
-   }];
-});
