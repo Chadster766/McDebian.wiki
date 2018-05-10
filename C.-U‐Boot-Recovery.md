@@ -1,5 +1,5 @@
 ## U‐Boot Recovery
-How to recover u-boot on the newer Linksys WRTxxxx\WRTxx series of routers.
+Instructions on how to recover u-boot on the newer Linksys WRTxxxx\WRTxx series of routers.
 
 U-Boot recovery should only be done if there is a good chance you corrupted u-boot by removing or overwriting mtd0, mtd1 or mtd2 nand partitions. 
 
