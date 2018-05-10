@@ -26,7 +26,7 @@ U-Boot recovery should only be done if there is a good chance you corrupted u-bo
 
 2) Start your TFTP Server
 
-3) Run command to load u-boot image to mtd0 partition
+3) Run commands to load u-boot image to mtd0 partition
 ```
 setenv serverip 192.168.1.2
 tftp 2000000 WRTxxxx_uboot_1.0.0.bin
@@ -52,7 +52,7 @@ Wait for kwboot to load which takes a while. Be careful to press a key to get th
 
 3) Start your TFTP Server
 
-4) Run command to load u-boot image to mtd0 partition
+4) Run commands to load u-boot image to mtd0 partition
 ```
 setenv serverip 192.168.1.2
 tftp 2000000 WRTxxxx_uboot_1.0.0.bin
