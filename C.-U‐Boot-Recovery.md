@@ -31,7 +31,7 @@ U-Boot recovery is a last resort and should only be done if there is a good chan
 3) Run command to load u-boot image to mtd0 partition
 ```
 setenv serverip 192.168.1.2
-tftp 2000000 WRT3200ACM_uboot_1.0.0.bin
+tftp 2000000 WRTxxxx_uboot_1.0.0.bin
 nand erase 0 200000
 nand write 2000000 0 200000
 reset
