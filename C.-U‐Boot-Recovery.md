@@ -8,7 +8,7 @@ U-Boot recovery should only be done if there is a good chance you corrupted u-bo
 ### Required software:
 
 1. [Tera Term](https://en.osdn.jp/projects/ttssh2/releases/)
-1. [TFTP Server](http://tftpd32.jounin.net/tftpd32_download.html)
+1. [TFTP Server](http://www.tftpd64.com/tftpd32_download.html)
 
 **(Only if you can't access u-boot)**
 
