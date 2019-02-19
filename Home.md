@@ -17,7 +17,7 @@ McDebian is a complete Debian operating system for newer model Linksys WRT route
 - McDebian network script properly sets hostapd wireless for different WRT models
 - Debian 9.6 (Stretch) root file system
 - Wireguard kernel module (Debian "Sid" wireguard package required for configuration)
-
+***
 ## Purpose
 
 To provide an advanced, powerful and customizable Linux router system that has:
