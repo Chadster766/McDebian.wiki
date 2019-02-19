@@ -4,34 +4,28 @@ This configuration will make all the Ethernet ports and wireless interfaces on t
 
 ## AP Configuration
 
-1) Disable the DHCP server.
-
-`systemctl disable isc-dhcp-server`
-
-2) Disable IPv4 NAT and IPv4\IPv6 firewall.
-
 ```
-iptables -D POSTROUTING -t nat -o eth0 -j MASQUERADE
-iptables -D INPUT -i eth0 -m state --state RELATED,ESTABLISHED -j ACCEPT
-iptables -D INPUT -i eth0 -p icmp -j ACCEPT
+auto wan
+#iface wan inet dhcp
+iface wan inet manual
+        #pre-up iptables-restore < /etc/iptables.up.rules
+        pre-up ifup --ignore-errors br0
 
-iptables-save > /etc/iptables.up.rules
+iface wan inet6 auto
+        #pre-up ip6tables-restore < /etc/ip6tables.up.rules
 
-ip6tables -D INPUT -i eth0 -m state --state RELATED,ESTABLISHED -j ACCEPT
-ip6tables -D INPUT -i eth0 -p ipv6-icmp -j ACCEPT
-ip6tables -D INPUT -i eth0 -p udp -m state --state NEW -m udp --dport 546 -j ACCEPT
-
-ip6tables-save > /etc/ip6tables.up.rules
+iface br0 inet static
+        bridge_ports lan1 lan2 lan3 lan4 wan
+        address 192.168.200.11
+        netmask 255.255.255.0
+        network 192.168.200.0
+        broadcast 192.168.200.255
+        gateway 192.168.200.1
+        pre-up /etc/network/mcdebian-model-check
 ```
-
-3) Add Internet port to the bridge. 
-
+AND
 ```
-sed -i "s/iface br0 inet static/iface br0 inet dhcp/" /etc/network/interfaces
-sed -i "s/iface eth0 inet dhcp/iface eth0 inet manual/" /etc/network/interfaces
-sed -i "s/bridge_ports eth1 wlan1 wlan0/bridge_ports eth0 eth1 wlan1 wlan0/" /etc/network/interfaces
+systemctl disable isc-dhcp-server
 ```
 
-4) Reboot
-
-`reboot`
+Keep in mind that for each WRT acting as an AP on the network will have to have unique local mac addresses specified in `/etc/network/mcdebian-model-check`.
