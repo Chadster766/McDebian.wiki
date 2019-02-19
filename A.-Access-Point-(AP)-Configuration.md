@@ -2,9 +2,38 @@
 
 This configuration will make all the Ethernet ports and wireless interfaces on the AP into a single network switch. Using the base configuration the AP will use DHCP to get an IP Address from your main router. Any devices connected to the AP are in essence directly connected to the upstream network.
 
-## AP Configuration
+## AP Configuration in /etc/network/interfaces
 
 ```
+# interfaces(5) file used by ifup(8) and ifdown(8)
+# Include files from /etc/network/interfaces.d:
+source-directory /etc/network/interfaces.d
+
+auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet manual
+
+auto eth1
+iface eth1 inet manual
+
+auto lan1
+iface lan1 inet manual
+
+auto lan2
+iface lan2 inet manual
+
+auto lan3
+iface lan3 inet manual
+
+auto lan4
+iface lan4 inet manual
+
+iface wlp1s0 inet manual
+	
+iface wlp2s0 inet manual
+
 auto wan
 #iface wan inet dhcp
 iface wan inet manual
@@ -14,13 +43,8 @@ iface wan inet manual
 iface wan inet6 auto
         #pre-up ip6tables-restore < /etc/ip6tables.up.rules
 
-iface br0 inet static
+iface br0 inet dhcp
         bridge_ports lan1 lan2 lan3 lan4 wan
-        address 192.168.200.11
-        netmask 255.255.255.0
-        network 192.168.200.0
-        broadcast 192.168.200.255
-        gateway 192.168.200.1
         pre-up /etc/network/mcdebian-model-check
 ```
 AND
