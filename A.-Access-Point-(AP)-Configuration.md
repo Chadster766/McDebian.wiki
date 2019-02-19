@@ -53,4 +53,4 @@ AND
 systemctl disable isc-dhcp-server
 ```
 
-Keep in mind that for each WRT acting as an AP on the network will have to have unique local mac addresses specified in `/etc/network/mcdebian-model-check`.
+Keep in mind that for each WRT on the network will have to have unique local mac addresses specified in `/etc/network/mcdebian-model-check`.
