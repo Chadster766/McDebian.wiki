@@ -43,6 +43,7 @@ iface wan inet manual
 iface wan inet6 auto
         #pre-up ip6tables-restore < /etc/ip6tables.up.rules
 
+#iface br0 inet static
 iface br0 inet dhcp
         bridge_ports lan1 lan2 lan3 lan4 wan
         pre-up /etc/network/mcdebian-model-check
