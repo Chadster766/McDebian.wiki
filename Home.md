@@ -17,9 +17,6 @@ To provide an advanced, powerful and customizable Linux router system that has:
 ## Design Team
 
 1. Chad McCue
-1. Francis Pereira
-1. @jbsky (GitHub User)
-1. @ValCher (Linksys Forum User)
 
 ## McDebian is compatible with the below Linksys WRT models:
 
@@ -30,6 +27,7 @@ To provide an advanced, powerful and customizable Linux router system that has:
 1. WRT1900ACS V1
 1. WRT1900ACS V2
 1. WRT3200ACM V1
+1. WRT32X V1
 
 
 ***
