@@ -4,19 +4,15 @@
 
 McDebian is a complete Debian operating system for newer model Linksys WRT routers. A USB Drive\Key is required for the Debian root file system (rootfs).
 ***
-# McDebian 4.19.12
+# McDebian 4.19.91
 ## Updates:
 
-- Linux Kernel 4.19.12
-- DSA switch implementation
-- LAN ports ordered to match WRT labels
-- Wireless driver mwlwifi 10.3.8.0-20181210
-- IPv6 base configuration is an IPv6 NAT implementation 
-- McDebian network script detects and displays WRT model in journalctl
-- McDebian network script properly sets fw_env.config for different WRT models
-- McDebian network script properly sets hostapd wireless for different WRT models
-- Debian 9.6 (Stretch) root file system
-- Wireguard kernel module (Debian "Sid" wireguard package required for configuration)
+- Linux Kernel 4.19.91
+- McDebian network script now resets U-Boot bootcount
+- Hostapd config now follows the new Debian 10 services process ("apt-get upgrade" no longer breaks hostapd configs) 
+- Debian 10.2 (Buster) root file system
+- Wireguard kernel module version: 0.0.20190913
+
 ***
 ## Purpose
 
