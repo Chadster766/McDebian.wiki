@@ -7,7 +7,7 @@
 ## Notes:
 This upgrade can be done without changing all your Debian configs.
 
-After the "apt-get upgrade" hostapd service will fail since the in Debian 10 the hostapd.conf DAEMON_CONF setting has been deprecated. To resolve this issue run the below commands:
+After the "apt-get upgrade" hostapd service will fail since in Debian 10 the hostapd.conf DAEMON_CONF setting has been deprecated. To resolve this issue run the below commands:
 ```
 #New setup for Hostapd with Debian Buster
 systemctl disable hostapd
