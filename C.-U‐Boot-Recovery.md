@@ -20,7 +20,7 @@ U-Boot recovery should only be done if there is a good chance you corrupted u-bo
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot
 1. http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/x64/kwboot-patched
 
-### You can also install u-boot-tools to get kwboot
+### You can also install _u-boot-tools_ to get kwboot
 
 ### If you still have access to u-boot on the WRT follow these instructions:
 
