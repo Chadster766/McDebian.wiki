@@ -12,7 +12,10 @@ U-Boot recovery should only be done if there is a good chance you corrupted u-bo
 
 **(Only if you can't access u-boot)**
 
-3. Linux x64 PC or VM (Example: Debian, Ubuntu, etc...)
+3. Linux PC or VM (Example: Debian, Ubuntu, etc...)
+Download the version of u-boot for your WRT hardware version:
+
+http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/
 
 ### Install _u-boot-tools_ to get kwboot
 
@@ -35,7 +38,7 @@ reset
 1) On the Linux PC load u-boot image into WRT memory via USB to TLL cable. Turn the WRT on at the same time you press enter to run the kwboot command. The timing is hard so you may have to attempt this multiple times before it loads.
 
 ```
-./kwboot -t /dev/ttyUSB0 -b ./WRT3200ACM_uboot_1.0.0.bin -B 115200 -p
+./kwboot -t /dev/ttyUSB0 -b ./WRTxxxx_uboot_1.0.0.bin -B 115200 -p
 ```
 
 Wait for kwboot to load which takes a while. Be careful to press a key to get the u-boot prompt once u-boot start otherwise you will have to do it over again. Keep in mind the point of this step it to get a u-boot prompt.
