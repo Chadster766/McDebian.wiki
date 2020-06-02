@@ -36,10 +36,6 @@ reset
 
 ```
 ./kwboot -t /dev/ttyUSB0 -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 -p
-
-#OR
-
-./kwboot-patched -f -t -p -b ../../WRT_series_BootCode_2/WRT_series_BootCode/WRT3200ACM_uboot_1.0.0.bin -B 115200 /dev/ttyUSB0
 ```
 
 Wait for kwboot to load which takes a while. Be careful to press a key to get the u-boot prompt once u-boot start otherwise you will have to do it over again. Keep in mind the point of this step it to get a u-boot prompt.
