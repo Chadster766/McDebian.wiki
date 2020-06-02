@@ -38,7 +38,7 @@ reset
 1) On the Linux PC load u-boot image into WRT memory via USB to TLL cable. Turn the WRT on at the same time you press enter to run the kwboot command. The timing is hard so you may have to attempt this multiple times before it loads.
 
 ```
-./kwboot -t /dev/ttyUSB0 -b ./WRTxxxx_uboot_1.0.0.bin -B 115200 -p
+kwboot -t /dev/ttyUSB0 -b ./WRTxxxx_uboot_1.0.0.bin -B 115200 -p
 ```
 
 Wait for kwboot to load which takes a while. Be careful to press a key to get the u-boot prompt once u-boot start otherwise you will have to do it over again. Keep in mind the point of this step it to get a u-boot prompt.
