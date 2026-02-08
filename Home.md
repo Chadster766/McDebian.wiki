@@ -1,6 +1,3 @@
-# New forum community available for Linksys and other networking products
-http://chadster766.com/forums/index.php
-
 # McDebian
 
 ***
