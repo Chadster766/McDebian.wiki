@@ -15,7 +15,7 @@ U-Boot recovery should only be done if there is a good chance you corrupted u-bo
 3. Linux PC or VM (Example: Debian, Ubuntu, etc...)
 Download the version of u-boot for your WRT hardware version:
 
-http://www.protechs-online.com/downloads/McDebian/u-boot-recovery/
+http://www.mccuesoft.com/downloads/McDebian/u-boot-recovery/
 
 ### Install _u-boot-tools_ to get kwboot
 
