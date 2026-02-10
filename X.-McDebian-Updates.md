@@ -20,15 +20,15 @@ systemctl enable hostapd@wlp2s0
 
 ## Firmware:
 ```
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-Buster-WRT1900AC-V1-FW_VER1_kernel_4.19.91.img
+wget --user=mcdebian --password=mcdebian-12345 http://www.mccuesoft.com/downloads/McDebian/firmwares/McDebian-Buster-WRT1900AC-V1-FW_VER1_kernel_4.19.91.img
 
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-Buster-WRT1900AC-V2-FW_VER1_kernel_4.19.91.img
+wget --user=mcdebian --password=mcdebian-12345 http://www.mccuesoft.com/downloads/McDebian/firmwares/McDebian-Buster-WRT1900AC-V2-FW_VER1_kernel_4.19.91.img
 
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-Buster-WRT1200AC-V1-FW_VER1_kernel_4.19.91.img
+wget --user=mcdebian --password=mcdebian-12345 http://www.mccuesoft.com/downloads/McDebian/firmwares/McDebian-Buster-WRT1200AC-V1-FW_VER1_kernel_4.19.91.img
 
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-Buster-WRT3200ACM-V1-FW_VER1_kernel_4.19.91.img
+wget --user=mcdebian --password=mcdebian-12345 http://www.mccuesoft.com/downloads/McDebian/firmwares/McDebian-Buster-WRT3200ACM-V1-FW_VER1_kernel_4.19.91.img
 
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/firmwares/McDebian-Buster-WRT32X-V1-FW_VER1_kernel_4.19.91.img
+wget --user=mcdebian --password=mcdebian-12345 http://www.mccuesoft.com/downloads/McDebian/firmwares/McDebian-Buster-WRT32X-V1-FW_VER1_kernel_4.19.91.img
 
 ```
 
@@ -40,7 +40,7 @@ Below is my recommended upgrade path:
 #McDebian Stretch Kernel 4.19.91 Updates
 cd /
 
-wget --user=mcdebian --password=mcdebian123 http://www.protechs-online.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-kernel-modules-firmwares-updates-v4.19.91-ver1.gz
+wget --user=mcdebian --password=mcdebian-12345 http://www.mccuesoft.com/downloads/McDebian/rootfs-updates/mcdebian-rootfs-kernel-modules-firmwares-updates-v4.19.91-ver1.gz
 
 rm -rf /lib/modules/*
 rm -rf /lib/firmware
